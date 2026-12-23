@@ -1,7 +1,7 @@
 # 🔧 demo-analysisJsonToObject - JSON自动解析工具
 
-![Java](https://img.shields.io/badge/Java-17+-orange?logo=java)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.4.1-brightgreen?logo=springboot)
+![Java](https://img.shields.io/badge/Java-25-orange?logo=java)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.2.1-brightgreen?logo=springboot)
 ![Jackson](https://img.shields.io/badge/Jackson-2.x-blue)
 ![License](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)
 
@@ -46,9 +46,9 @@ flowchart TB
     end
     
     subgraph Tech["🛠️ 技术栈"]
-        SB["Spring Boot 3.4.1"]
+        SB["Spring Boot 4.2.1"]
         JD["Jackson"]
-        JDK["Java 17"]
+        JDK["Java 25"]
     end
 
     Input --> Controller
